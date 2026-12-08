@@ -1,0 +1,29 @@
+[
+  {
+    "job_id":"SYN-JD-ML",
+    "title":"Junior Machine Learning Analyst",
+    "description":"Build and evaluate machine learning models with the analytics team.\nRequired Skills:\nPython, Pandas, NumPy, Scikit-learn, SQL\nPreferred Skills:\nNLP, Matplotlib, Git",
+    "required_skills":["Python","Pandas","NumPy","Scikit-learn","SQL"],
+    "preferred_skills":["NLP","Matplotlib","Git"],
+    "minimum_experience_years":1.0,
+    "relevance":{"SYN-001":3,"SYN-002":3,"SYN-006":3,"SYN-009":3,"SYN-012":3,"SYN-015":3,"SYN-019":3}
+  },
+  {
+    "job_id":"SYN-JD-WEB",
+    "title":"Web Application Developer",
+    "description":"Develop responsive web experiences and backend services.\nRequired Skills:\nJavaScript, React, HTML, CSS, REST API\nPreferred Skills:\nPython, Flask, Django, Git",
+    "required_skills":["JavaScript","React","HTML","CSS","REST API"],
+    "preferred_skills":["Python","Flask","Django","Git"],
+    "minimum_experience_years":2.0,
+    "relevance":{"SYN-003":3,"SYN-008":3,"SYN-013":3,"SYN-016":3,"SYN-018":2}
+  },
+  {
+    "job_id":"SYN-JD-DATA",
+    "title":"Data and Business Intelligence Associate",
+    "description":"Analyze datasets and communicate insights using dashboards.\nRequired Skills:\nSQL, Excel, Pandas, Power BI\nPreferred Skills:\nPython, NumPy, Seaborn, Matplotlib",
+    "required_skills":["SQL","Excel","Pandas","Power BI"],
+    "preferred_skills":["Python","NumPy","Seaborn","Matplotlib"],
+    "minimum_experience_years":1.0,
+    "relevance":{"SYN-004":3,"SYN-009":2,"SYN-011":3,"SYN-017":3}
+  }
+]
